@@ -17,6 +17,21 @@ Each project includes source code, a README, a one-page report, and automated te
 
 **Verification:** All 11 included unit tests passed in the development workspace.
 
+## C++ projects
+
+| Project | Level | Skills | Report |
+|---|---|---|---|
+| [01 — Sensor Calibration Calculator](cpp-projects/01_sensor_calibration/) | Minor | Linear interpolation, structures, input validation | [PDF](cpp-projects/01_sensor_calibration/01_Sensor_Calibration_Report.pdf) |
+| [02 — Biomedical Bench Signal Analyzer](cpp-projects/02_signal_analyzer/) | Minor | CSV parsing, vectors, waveform statistics | [PDF](cpp-projects/02_signal_analyzer/02_Signal_Analyzer_Report.pdf) |
+| [03 — Rehabilitation Joint Motion Simulator](cpp-projects/03_joint_motion_simulator/) | Complex | Object-oriented design, PD control, numerical integration, simulation | [PDF](cpp-projects/03_joint_motion_simulator/03_Joint_Motion_Simulator_Report.pdf) |
+
+- [C++ project index and setup instructions](cpp-projects/README.md)
+- [Demonstration results and motion-response chart](cpp-projects/DEMO.md)
+
+Each project includes source code, a README, a one-page report, and automated tests. A C++17 compiler is required; no third-party C++ dependencies are needed.
+
+**Verification:** All 17 included C++ automated checks passed in the development workspace.
+
 ## Related engineering portfolio
 
 [BMET CAD Portfolio](https://github.com/CherrY2526/bmet-cad-portfolio) — 15 mechanical CAD projects covering bench fixtures and upper- and lower-limb joint demonstrations.

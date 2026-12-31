@@ -1,0 +1,10 @@
+/build/
+/01_sensor_calibration/calibration
+/01_sensor_calibration/test_calibration
+/02_signal_analyzer/signal_analyzer
+/02_signal_analyzer/test_signal
+/03_joint_motion_simulator/joint_simulator
+/03_joint_motion_simulator/test_simulator
+/03_joint_motion_simulator/trajectory.csv
+*.exe
+.DS_Store
